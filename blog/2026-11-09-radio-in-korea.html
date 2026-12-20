@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Getting an Amateur Radio License in Korea - Juha Park</title>
+    <script>
+        (function () {
+            const savedTheme = localStorage.getItem('theme');
+            if (savedTheme === 'dark') {
+                document.documentElement.setAttribute('data-theme', 'dark');
+            }
+            const savedContrast = localStorage.getItem('contrast');
+            if (savedContrast === 'high') {
+                document.documentElement.setAttribute('data-contrast', 'high');
+            }
+        })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Inconsolata:wght@200..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../style.css">
+    <style>
+        /* Blog post specific styles */
+        .post-header {
+            margin-bottom: 50px;
+        }
+
+        .post-meta {
+            color: var(--text-secondary);
+            font-size: 0.9em;
+            margin-bottom: 15px;
+        }
+
+        .post-title {
+            font-size: 2.5em;
+            font-weight: normal;
+            margin-bottom: 20px;
+            line-height: 1.3;
+        }
+
+        .post-content {
+            line-height: 1.8;
+            font-size: 1.05em;
+        }
+
+        .post-content p {
+            margin-bottom: 20px;
+            color: var(--text-primary);
+        }
+
+        .post-content h2,
+        .post-content h3 {
+            font-weight: normal;
+            margin-top: 40px;
+            margin-bottom: 20px;
+            color: var(--text-primary);
+        }
+
+        .post-content h2 {
+            font-size: 1.8em;
+        }
+
+        .post-content h3 {
+            font-size: 1.4em;
+        }
+
+        .post-content code {
+            background: var(--bg-secondary);
+            padding: 2px 6px;
+            border: 1px solid var(--border);
+            font-family: 'Courier New', monospace;
+            font-size: 0.9em;
+        }
+
+        .post-content pre {
+            background: var(--bg-secondary);
+            border: 1px solid var(--border);
+            padding: 20px;
+            overflow-x: auto;
+            margin: 25px 0;
+        }
+
+        .post-content pre code {
+            background: none;
+            padding: 0;
+            border: none;
+        }
+
+        .post-content ul,
+        .post-content ol {
+            margin-left: 25px;
+            margin-bottom: 20px;
+        }
+
+        .post-content li {
+            margin-bottom: 10px;
+            color: var(--text-primary);
+        }
+
+        .post-content a {
+            color: var(--accent);
+            text-decoration: none;
+            border-bottom: 1px solid var(--accent);
+        }
+
+        .post-content a:hover {
+            color: var(--accent-hover);
+            border-bottom-color: var(--accent-hover);
+        }
+
+        .post-footer {
+            margin-top: 60px;
+            padding-top: 30px;
+            border-top: 1px solid var(--border);
+        }
+
+        .back-link {
+            color: var(--accent);
+            text-decoration: none;
+            font-size: 0.95em;
+        }
+
+        .back-link:hover {
+            color: var(--accent-hover);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container narrow">
+        <header>
+            <a href="#main-content" class="skip-link">Skip to main content</a>
+            <div class="header-left">
+                <h1><a href="../index.html">Juha Park</a></h1>
+                <div class="tagline">I make stuff, sometimes</div>
+            </div>
+            <nav>
+                <a href="../index.html">about</a>
+                <a href="../projects.html">projects</a>
+                <a href="../blog.html" class="active">blog</a>
+                <a href="../contact.html">contact</a>
+                <div class="theme-controls">
+                    <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle theme"
+                        title="Dark/light theme">
+                        <svg class="dark-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                            viewBox="0 0 24 24">
+                            <path fill="currentColor"
+                                d="M12.058 20q-3.333 0-5.667-2.334T4.058 12q0-2.47 1.413-4.535q1.414-2.067 4.01-2.973q.306-.107.536-.056t.381.199t.192.38q.04.233-.063.489q-.194.477-.282.971T10.158 7.5q0 2.673 1.863 4.537q1.864 1.863 4.537 1.863q.698 0 1.277-.148q.58-.148.988-.24q.218-.04.399.01t.292.176q.115.125.156.308t-.047.417q-.715 2.45-2.803 4.013T12.058 20" />
+                        </svg>
+                        <svg class="light-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                            viewBox="0 0 24 24">
+                            <path fill="currentColor"
+                                d="M12 17q-2.075 0-3.537-1.463T7 12q0-2.075 1.463-3.537T12 7q2.075 0 3.538 1.463T17 12q0 2.075-1.463 3.538T12 17M2 13q-.425 0-.712-.288T1 12q0-.425.288-.712T2 11h2q.425 0 .713.288T5 12q0 .425-.288.713T4 13zm18 0q-.425 0-.712-.288T19 12q0-.425.288-.712T20 11h2q.425 0 .713.288T23 12q0 .425-.288.713T22 13zm-8-8q-.425 0-.712-.288T11 4V2q0-.425.288-.712T12 1q.425 0 .713.288T13 2v2q0 .425-.288.713T12 5m0 18q-.425 0-.712-.288T11 22v-2q0-.425.288-.712T12 19q.425 0 .713.288T13 20v2q0 .425-.288.713T12 23M5.65 7.05L4.575 6q-.3-.275-.288-.7t.288-.725q.3-.3.725-.3t.7.3L7.05 5.65q.275.3.275.7t-.275.7q-.275.3-.687.288T5.65 7.05M18 19.425l-1.05-1.075q-.275-.3-.275-.712t.275-.688q.275-.3.688-.287t.712.287L19.425 18q.3.275.288.7t-.288.725q-.3.3-.725.3t-.7-.3M16.95 7.05q-.3-.275-.288-.687t.288-.713L18 4.575q.275-.3.7-.288t.725.288q.3.3.3.725t-.3.7L18.35 7.05q-.3.275-.7.275t-.7-.275M4.575 19.425q-.3-.3-.3-.725t.3-.7l1.075-1.05q.3-.275.713-.275t.687.275q.3.275.288.688t-.288.712L6 19.425q-.275.3-.7.288t-.725-.288" />
+                        </svg>
+                    </button>
+                    <button class="contrast-toggle" onclick="toggleContrast()" aria-label="Toggle high contrast"
+                        title="High contrast mode">
+                        <svg class="contrast-icon" width="20" height="20" viewBox="0 0 24 24"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2" />
+                            <path d="M 12 2 A 10 10 0 0 1 12 22 Z" fill="currentColor" />
+                        </svg>
+                    </button>
+                </div>
+            </nav>
+        </header>
+
+        <main>
+            <article id="main-content">
+                <div class="post-header">
+                    <div class="post-meta">November 9, 2026</div>
+                    <h1 class="post-title">Getting an Amateur Radio License in Korea</h1>
+                </div>
+
+                <div class="post-content">
+                    <h2 id="why-">Why?</h2>
+                    <p>I thought it would be fun. Anyways. </p>
+                    <h2 id="licensing-process">Licensing process</h2>
+                    <p>It is more or less similar to licensing in the US, with a few caveats (mostly regulatory stuff).
+                    </p>
+                    <ul>
+                        <li>For the lowest-level license (4th class license), you only need to take a day-long class -
+                            no test needed!</li>
+                        <li>For any upper class licenses, you need to take a license exam. However, if you have a
+                            history of operating with a lower level license for n+ years (or work in the commercial
+                            field of RF), you can get some subject requirements waived.</li>
+                    </ul>
+                    <h3 id="licensing-troubles">Licensing troubles</h3>
+                    <p>Here is a list of troubles you might come across (many of which only apply if you are US-based):
+                    </p>
+                    <ul>
+                        <li>There are not many study resources out there<ul>
+                                <li>Practice problems exist but none are as comprehensive as hamstudy.org, for example
+                                </li>
+                                <li>Not a released question bank - can mostly only study based on previously seen exam
+                                    questions</li>
+                            </ul>
+                        </li>
+                        <li>You do have to speak/read Korean</li>
+                        <li>You might have to be a citizen?</li>
+                        <li>You do need a Korean address (to get a certified station, your license, and your callsign -
+                            more on that later)</li>
+                        <li>Your equipment has to be certified, if you want to actually operate</li>
+                    </ul>
+                    <h2 id="interesting-differences">Interesting differences</h2>
+                    <p>There are many interesting differences in radio/operating regulations! As well as licensing. Some
+                        of note: </p>
+                    <ul>
+                        <li>You only get assigned one callsign based on the location of your first station; can’t change
+                            callsign <em>(no vanity callsigns!)</em><a href="#sn-1" class="sidenote-ref">1</a><span class="sidenote" id="sn-1">So there is a strategy to get the first letter you want, by changing the region of your
+                        first station. For example, if I have my first station in Seoul, I know my callsign would start
+                        with H. Since callsigns are assigned sequentially usually you have a good idea of what the first
+                        ~3 letters are.</span></li>
+                        <li>Repeaters are illegal unless for emergency use</li>
+                        <li>You cannot have someone else operate under your license or license privileges</li>
+                        <li>Your equipment (that comprises your station) must be inspected and certified safe/good
+                            enough before you can start operating</li>
+                        <li><em>You</em> don’t get a callsign, your <em>station</em> does. Even if you get licensed, you
+                            will not receive a callsign until you have a certified station.<a href="#sn-2" class="sidenote-ref">2</a><span class="sidenote" id="sn-2">I did not know this! So when I first got licensed I was confused as to why I didn’t get a
+                        callsign.</span></p></li>
+                        <li>For licenses that include CW privileges, both Korean and English CW proficiency is expected;
+                            however, it is only assessed visually (through dots and dashes) with no listening
+                            assessment<a href="#sn-3" class="sidenote-ref">3</a><span class="sidenote" id="sn-3">I have some thoughts about this, as many CW people reading this probably also do…</span></p>
+                            I can only assume that some of these stringent rules stem from proximity to North Korea.
+                        </li>
+                    </ul>
+                    <p><img src="https://i.namu.wiki/i/trk1C5sjIZgHSDQF7sl00pVeGPM0k82j8V8dIbb5Eh9DDZejhV9DrS_FGGkI4uLqfnVi26enGv2cO0JOnd7quw.png"
+                            alt="Korean Morse code chart"><br>
+                        <em>Korean Morse code!</em>
+                    </p>
+                    <p>Also, you can get a fancy proof of license!
+                        <img src="../assets/bQkNV4f.jpeg" alt="Fancy proof of license" style="max-width: 60%; height: auto;"><br>
+                    </p>
+                    <h2 id="class">Class</h2>
+                    <p><img src="../assets/66w604w.jpeg" alt="Class materials" style="max-width: 60%; height: auto;"><br>
+                        The class ran from 10am to 5-6pm. There is an hour break in between for lunch. </p>
+                    <p>The course covered basic regulations, as well as foundational EE/radio concepts. It’s more or
+                        less similar to the tech license materials, except with some General-level technical components.
+                        I assume this is because people aren’t being tested on the material afterwards. </p>
+                    <h2 id="culture">Culture</h2>
+                    <h3 id="swap-meets">Swap meets</h3>
+                    <p>There are monthly swap meets by region!
+                        They tend to be relatively small, but I still got some good stuff (i.e. dummy load for pretty
+                        cheap) and talked to some very nice hams. One even went to Dayton Hamvention a few years ago! <br>
+                        <img src="../assets/iUD1hew.jpeg" alt="Some straight keys" style="max-width: 60%; height: auto;">
+                        <br><em>Some “practice” straight keys with buzzers attached</em><br>
+                    </p>
+                    <h3 id="demographics">Demographics</h3>
+                    <p>I think during the process of licensing, taking a class, and going to a swap meet, I saw one (1)
+                        YL. Other than that, typical ham demographics. </p>
+                    <p>It is also of note that I was asked what my dad does for a living, as almost all youth hams come
+                        from families of firefighters/police/navy, or less often, families of hams. Similar to the US,
+                        it seems that ham radio is mostly an &quot;inherited hobby&quot;. </p>
+                    <h2 id="final-thoughts">Final thoughts</h2>
+                    <p>I wish I could have had more time to get a station certified/operate in Korea. However, it was
+                        fun exploring ham radio as a hobby in another country. If anyone is thinking of getting licensed
+                        in Korea and have questions, please feel free to contact me! </p>
+                </div>
+
+                <div class="post-footer">
+                    <a href="../blog.html" class="back-link">← Back to all posts</a>
+                </div>
+            </article>
+        </main>
+    </div>
+
+    <script src="../script.js"></script>
+    <script data-goatcounter="https://juhapark21.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+
+</html>
